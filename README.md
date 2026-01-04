@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on ... Coraline Wii, .wii file format. Details can be found on Reshax, and Vg-Resource under the same username as my github profile.
 - 📫 How to reach me ... You can reach me through dms/pms on Vg-Resource (Rypie), Reshax (Rypie109), and Discord (Rypie110).
 - 😄 Pronouns: ... He/Him
-- ⚡ Fun fact: ... I am related to Sarah Hyland
+- ⚡ Fun fact: ... I am cousins with a famous actor
 
 <!---
 Rypie109/Rypie109 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
