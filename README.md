@@ -1,10 +1,10 @@
 - 👋 Hi, I’m @Rypie109
-- 👀 I’m interested in ... Modding, datamining, reverse engineering, 3d modeling & animating in Blender, and tech repair
-- 🌱 I’m currently learning ... Every aspect of the inner workings of Coraline for Wii. German on Duolingo.
+- 👀 I’m interested in ... Modding, datamining, reverse engineering, 3d modeling & animating in Blender, and tech repair, data recovery
+- 🌱 I’m currently learning ... Every aspect of the inner workings of Coraline for Wii.
 - 💞️ I’m looking to collaborate on ... Coraline Wii, .wii file format. Details can be found on Reshax, and Vg-Resource under the same username as my github profile.
 - 📫 How to reach me ... You can reach me through dms/pms on Vg-Resource (Rypie), Reshax (Rypie109), and Discord (Rypie110).
 - 😄 Gender: ... Male
-- ⚡ Fun fact: ... I am cousins with a famous actor
+- ⚡ Fun fact: ... I am cousins with a famous actress
 
 <!---
 Rypie109/Rypie109 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
